@@ -1,74 +1,74 @@
 {
-  "version": "26.4-pre-2",
-  "time": "2026-11-27T18:30:53.180472",
+  "version": "26.4-pre-3",
+  "time": "2026-12-01T16:48:59.910777",
   "files": {
     "en_us.json": {
       "sha1": "ff74a891c4f1336dbb58a34d1864deeaaed9c52d",
       "size": 565097
     },
     "zh_cn.json": {
-      "sha1": "82e35ea45dee5af0a68788d453d51cc7c305c77b",
-      "size": 572560
+      "sha1": "a89aca01fd0955d28441b062821040acb7233902",
+      "size": 572710
     },
     "zh_hk.json": {
-      "sha1": "70ff7f241dbdeb7228720b6ed7de3db2f1e03f1c",
-      "size": 573426
+      "sha1": "dbc45d5c9c15551d883277ef07b6322d942bbed5",
+      "size": 573569
     },
     "zh_tw.json": {
-      "sha1": "30ea57d749518dd82850459ad9ca64af3d58e254",
-      "size": 576344
+      "sha1": "6153a238e49132b7b25e55fd22019fc7f4f7e9ee",
+      "size": 576490
     },
     "lzh.json": {
-      "sha1": "c99d0fd254db8d317956f4f395209b3617bd3d71",
-      "size": 513463
+      "sha1": "a9e999bab354ccab1822e2c6fc304b157cb1df0d",
+      "size": 513565
     },
     "ja_jp.json": {
-      "sha1": "0d7db6fea77e4064ab3277378b21ca8d1cb48e5b",
-      "size": 700666
+      "sha1": "91db2ac5884d2abc76e0aabf01b56899fcd42b01",
+      "size": 700847
     },
     "ko_kr.json": {
-      "sha1": "006d8087918bd34a22a40b4b2f234f30326f3aca",
-      "size": 656119
+      "sha1": "702c1dc221325d7c88ef585e13b9fd2995f364f1",
+      "size": 656301
     },
     "vi_vn.json": {
-      "sha1": "577c93e90ea21bd4315aeb0e0f3bd405dcc7746b",
-      "size": 681187
+      "sha1": "06b1a020ea2660e095835574a85f8401aef5aa2c",
+      "size": 681380
     },
     "de_de.json": {
-      "sha1": "c1d76bfafb9907264c17f9d2d401aa42f81cf6fc",
-      "size": 625234
+      "sha1": "3337f1a2e3a94b67af10db0a5ae2da2a8da0fde9",
+      "size": 625397
     },
     "es_es.json": {
-      "sha1": "afff81c92910a83b498ef316c64d44648eda0e32",
-      "size": 624447
+      "sha1": "18a9a656134a6154289f835fd73570bf0b6b335b",
+      "size": 624617
     },
     "fr_fr.json": {
-      "sha1": "5c728e11bed2bdf7b67a833d78c8672c8f1c1bef",
-      "size": 639866
+      "sha1": "f146b3e2a0d997480089bd280166675ba7fc089d",
+      "size": 640044
     },
     "it_it.json": {
-      "sha1": "cec8b28d8da6f60b0baf24aeb1ba0c31c20a08f4",
-      "size": 622276
+      "sha1": "9a07b41ffeda89590e902b023c1f9dc0ceceed84",
+      "size": 622435
     },
     "nl_nl.json": {
-      "sha1": "c921550fd92816b5c06866a457b8d9f819bcb211",
-      "size": 607364
+      "sha1": "10064bc482ff81de8cee39395e9ec3edd76536ab",
+      "size": 607544
     },
     "pt_br.json": {
-      "sha1": "7306498d4117530591b4c6ebefd40e33ec8ce9f4",
-      "size": 614019
+      "sha1": "96b15f53b00d915774d0ee50e4f8f2de8c49c6ce",
+      "size": 614254
     },
     "ru_ru.json": {
-      "sha1": "952874e29b82ca49622119fc80809889b143d01f",
-      "size": 788641
+      "sha1": "8d81bdbc4031979cead97c051218198c9d2e6d20",
+      "size": 788877
     },
     "th_th.json": {
-      "sha1": "6a3674c52c0da5bfc780361a7195055eb92921f6",
-      "size": 915179
+      "sha1": "ed5dd6f0f75105cd7d3324523cee8702df9951c8",
+      "size": 917694
     },
     "uk_ua.json": {
-      "sha1": "dafda5a72fa8c1afd0c6860f89386199014333d9",
-      "size": 788220
+      "sha1": "0ae0843e737378cda174673984bfd6b97a2a48bc",
+      "size": 788429
     }
   }
 }
