@@ -1,6 +1,6 @@
 {
-  "version": "26.4.1-rc-1",
-  "time": "2026-12-10T18:59:53.506909",
+  "version": "26.4.1-rc-2",
+  "time": "2026-12-15T07:47:41.408797",
   "files": {
     "en_us.json": {
       "sha1": "ff74a891c4f1336dbb58a34d1864deeaaed9c52d",
@@ -27,24 +27,24 @@
       "size": 700958
     },
     "ko_kr.json": {
-      "sha1": "702c1dc221325d7c88ef585e13b9fd2995f364f1",
-      "size": 656301
+      "sha1": "dfb7952c8caedc5de9027bf7dfe563e3bdaa1743",
+      "size": 656248
     },
     "vi_vn.json": {
       "sha1": "06b1a020ea2660e095835574a85f8401aef5aa2c",
       "size": 681380
     },
     "de_de.json": {
-      "sha1": "05f07309cac7679d73d048a032f2482eb66b0122",
-      "size": 625634
+      "sha1": "327072d44ea9f88607b5874901241d1e1ba1e214",
+      "size": 625666
     },
     "es_es.json": {
       "sha1": "f6bd58a73f4c0c8ce9878eb378025d07b2e1410a",
       "size": 624613
     },
     "fr_fr.json": {
-      "sha1": "c5907265126a41dbef6f843cddddcfefc2d3b022",
-      "size": 640208
+      "sha1": "ff320664343c616a58502640400bf092d348311e",
+      "size": 640142
     },
     "it_it.json": {
       "sha1": "9a07b41ffeda89590e902b023c1f9dc0ceceed84",
@@ -55,16 +55,16 @@
       "size": 607533
     },
     "pt_br.json": {
-      "sha1": "b6364c19849c9ed912c38ec2eb94fb1a056f9972",
-      "size": 614542
+      "sha1": "daf4fbade268dd2fb867566597fd159b326a22c9",
+      "size": 614545
     },
     "ru_ru.json": {
       "sha1": "6daa46d0e8f5cbaa19d34002cb291ffc48a2a220",
       "size": 788847
     },
     "th_th.json": {
-      "sha1": "ed5dd6f0f75105cd7d3324523cee8702df9951c8",
-      "size": 917694
+      "sha1": "5be6942153a318b1e97148369298d59360b79053",
+      "size": 917790
     },
     "uk_ua.json": {
       "sha1": "0ae0843e737378cda174673984bfd6b97a2a48bc",
