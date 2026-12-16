@@ -1,6 +1,6 @@
 {
-  "version": "26.4.1-rc-2",
-  "time": "2026-12-15T07:47:41.408797",
+  "version": "26.4.1-rc-3",
+  "time": "2026-12-16T03:15:48.111409",
   "files": {
     "en_us.json": {
       "sha1": "ff74a891c4f1336dbb58a34d1864deeaaed9c52d",
@@ -35,8 +35,8 @@
       "size": 681380
     },
     "de_de.json": {
-      "sha1": "327072d44ea9f88607b5874901241d1e1ba1e214",
-      "size": 625666
+      "sha1": "8e31461b4ca9e88884dedd623e36474bd8d4bf12",
+      "size": 625681
     },
     "es_es.json": {
       "sha1": "f6bd58a73f4c0c8ce9878eb378025d07b2e1410a",
