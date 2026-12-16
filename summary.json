@@ -1,6 +1,6 @@
 {
-  "version": "26.4.1-rc-3",
-  "time": "2026-12-16T03:15:48.111409",
+  "version": "26.4.1-rc-4",
+  "time": "2026-12-16T22:25:18.902906",
   "files": {
     "en_us.json": {
       "sha1": "ff74a891c4f1336dbb58a34d1864deeaaed9c52d",
@@ -15,8 +15,8 @@
       "size": 573560
     },
     "zh_tw.json": {
-      "sha1": "6153a238e49132b7b25e55fd22019fc7f4f7e9ee",
-      "size": 576490
+      "sha1": "a2b1d5a1ba3db3a00f8faed1a648627cbbbe585a",
+      "size": 576492
     },
     "lzh.json": {
       "sha1": "2714a6ed5695b4bf4f6e2a14f90e8040dc3b3805",
@@ -27,8 +27,8 @@
       "size": 700958
     },
     "ko_kr.json": {
-      "sha1": "dfb7952c8caedc5de9027bf7dfe563e3bdaa1743",
-      "size": 656248
+      "sha1": "bae4598fda10242b071f3146a36c5b9fbe89fb42",
+      "size": 656266
     },
     "vi_vn.json": {
       "sha1": "06b1a020ea2660e095835574a85f8401aef5aa2c",
