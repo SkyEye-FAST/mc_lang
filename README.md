@@ -2,6 +2,13 @@
 
 A collection of Minecraft language files, including translations for certain languages.
 
+## Branches
+
+- `master` (this branch): 17 selected languages.
+- `all-languages`: every language available in the game. `full/` and `valid/` have the same layout as on `master`.
+
+Both branches are updated by the scheduled workflow on `master`.
+
 ## Files
 
 - `full/`: Contains all downloaded language files.

@@ -8,13 +8,16 @@ jobs:
   build:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
+        # Scheduled workflows only run on the default branch, so it updates every branch.
+        branch: ["master", "all-languages"]
         python-version: ["3.13"]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.head_ref }}
+          ref: ${{ matrix.branch }}
           fetch-depth: 0
 
       - name: Install uv and set the python version
