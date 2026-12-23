@@ -9,6 +9,7 @@ import hashlib
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Final
@@ -27,28 +28,8 @@ LANG_DIR_VALID: Final[Path] = CURRENT_PATH / "valid"
 LANG_DIR_FULL.mkdir(exist_ok=True)
 LANG_DIR_VALID.mkdir(exist_ok=True)
 
-# Language list
-LANG_LIST: Final[tuple[str, ...]] = (
-    "en_us",
-    "zh_cn",
-    "zh_hk",
-    "zh_tw",
-    "lzh",
-    "ja_jp",
-    "ko_kr",
-    "vi_vn",
-    "de_de",
-    "es_es",
-    "fr_fr",
-    "it_it",
-    "nl_nl",
-    "pt_br",
-    "ru_ru",
-    "th_th",
-    "uk_ua",
-)
-
 MAX_RETRIES: Final[int] = 3  # Maximum retry attempts
+MAX_WORKERS: Final[int] = 8  # Maximum parallel downloads
 
 
 def get_response(url: str) -> r.Response | None:
@@ -146,7 +127,7 @@ def get_file(url: str, file_name: str, file_path: Path, sha1: str) -> None:
     if success:
         print(f'File "{file_name}" downloaded successfully. Time elapsed: {elapsed_time:.2f} s.\n')
     else:
-        print(f'Unable to download file "{file_name}". Time elapsed: {elapsed_time:.2f} s.\n')
+        sys.exit(f'Unable to download file "{file_name}". Time elapsed: {elapsed_time:.2f} s.')
 
 
 # Get version_manifest_v2.json
@@ -208,21 +189,49 @@ with ZipFile(client_path) as client:
 print("Deleting client.jar...\n")
 client_path.unlink()
 
+
+def get_asset(asset_name: str, file_path: Path) -> None:
+    """Download a game asset unless the local copy is already current.
+
+    Args:
+        asset_name (str): Asset name in the asset index
+        file_path (Path): File save path
+
+    """
+    file_hash = asset_index[asset_name]["hash"]
+    if file_path.exists() and check_sha1(file_path, file_hash):
+        return
+    print(f'Downloading "{asset_name}" ({file_hash})...')
+    get_file(
+        f"https://resources.download.minecraft.net/{file_hash[:2]}/{file_hash}",
+        file_path.name,
+        file_path,
+        file_hash,
+    )
+
+
+# Get the in-game language list, which also defines the language order
+pack_path = CURRENT_PATH / "pack.mcmeta"
+get_asset("pack.mcmeta", pack_path)
+pack_languages: dict[str, dict[str, Any]] = orjson.loads(pack_path.read_bytes())["language"]
+pack_path.unlink()
+LANG_LIST: Final[tuple[str, ...]] = tuple(pack_languages)
+
+# Delete files of languages removed from the game
+for lang_dir in (LANG_DIR_FULL, LANG_DIR_VALID):
+    for lang_path in lang_dir.glob("*.json"):
+        if lang_path.stem not in pack_languages:
+            print(f'Deleting "{lang_dir.name}/{lang_path.name}"...')
+            lang_path.unlink()
+
 # Get language files
-language_files_list = [f"{_}.json" for _ in LANG_LIST if _ != "en_us"]
-for lang in language_files_list:
-    lang_asset = asset_index.get(f"minecraft/lang/{lang}")
-    if lang_asset:
-        file_hash = lang_asset["hash"]
-        print(f'Downloading language file "{lang}" ({file_hash})...')
-        get_file(
-            f"https://resources.download.minecraft.net/{file_hash[:2]}/{file_hash}",
-            lang,
-            LANG_DIR_FULL / lang,
-            file_hash,
+with ThreadPoolExecutor(MAX_WORKERS) as pool:
+    list(
+        pool.map(
+            lambda lang: get_asset(f"minecraft/lang/{lang}.json", LANG_DIR_FULL / f"{lang}.json"),
+            (lang for lang in LANG_LIST if lang != "en_us"),
         )
-    else:
-        print(f"{lang} does not exist.\n")
+    )
 
 # Define constants
 VALID_PATTERN = re.compile(
@@ -268,10 +277,17 @@ def is_valid_key(translation_key: str) -> bool:
     )
 
 
-# Modify language files
+# Modify language files and collect language metadata
+languages: dict[str, dict[str, Any]] = {}
 for lang_name in LANG_LIST:
     with open(LANG_DIR_FULL / f"{lang_name}.json", encoding="utf-8") as lang_file_in:
         data: dict[str, str] = orjson.loads(lang_file_in.read())
+    languages[lang_name] = {
+        "name": data["language.name"],
+        "region": data["language.region"],
+        "code": data["language.code"],
+        "bidirectional": pack_languages[lang_name]["bidirectional"],
+    }
     edited_data: dict[str, str] = {k: v for k, v in data.items() if is_valid_key(k)}
     with open(
         LANG_DIR_VALID / f"{lang_name}.json", "w", encoding="utf-8", newline="\n"
@@ -282,6 +298,10 @@ for lang_name in LANG_LIST:
         ).decode('utf-8')
         lang_file_out.write(json_str)
     print(f'Valid strings extracted from "{lang_name}.json".')
+
+# Generate languages.json
+with open(CURRENT_PATH / "languages.json", "w", encoding="utf-8", newline="\n") as f:
+    f.write(orjson.dumps(languages, option=orjson.OPT_INDENT_2).decode("utf-8"))
 
 # Generate summary.json
 summary = {"version": VERSION, "time": datetime.now().isoformat(), "files": {}}

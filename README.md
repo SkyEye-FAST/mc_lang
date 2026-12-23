@@ -1,11 +1,11 @@
 # mc_lang
 
-A collection of Minecraft language files, including translations for certain languages.
+A collection of Minecraft language files, including translations for all in-game languages.
 
 ## Branches
 
-- `master` (this branch): 17 selected languages.
-- `all-languages`: every language available in the game. `full/` and `valid/` have the same layout as on `master`.
+- `master`: 17 selected languages.
+- `all-languages` (this branch): every language available in the game. `full/` and `valid/` have the same layout as on `master`.
 
 Both branches are updated by the scheduled workflow on `master`.
 
@@ -13,6 +13,7 @@ Both branches are updated by the scheduled workflow on `master`.
 
 - `full/`: Contains all downloaded language files.
 - `valid/`: Contains filtered language files with only "valid" translation keys.
+- `languages.json`: The name, region, language code and text direction of each language, in the in-game order.
 - `version.txt`: The latest Minecraft snapshot version used.
 - `summary.json`: Some information about the languaeg files in the repository.
 
