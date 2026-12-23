@@ -1,0 +1,872 @@
+{
+  "en_us": {
+    "name": "English",
+    "region": "United States",
+    "code": "en_us",
+    "bidirectional": false
+  },
+  "af_za": {
+    "name": "Afrikaans",
+    "region": "Suid-Afrika",
+    "code": "afr_ZA",
+    "bidirectional": false
+  },
+  "esan": {
+    "name": "Andalûh",
+    "region": "Andaluçía",
+    "code": "spa_ES-AN",
+    "bidirectional": false
+  },
+  "enp": {
+    "name": "Anglish",
+    "region": "Oned Riches",
+    "code": "qep",
+    "bidirectional": false
+  },
+  "ast_es": {
+    "name": "Asturianu",
+    "region": "Asturies",
+    "code": "ast_ES",
+    "bidirectional": false
+  },
+  "az_az": {
+    "name": "Azərbaycanca",
+    "region": "Azərbaycan",
+    "code": "aze_AZ",
+    "bidirectional": false
+  },
+  "id_id": {
+    "name": "Bahasa Indonesia",
+    "region": "Indonesia",
+    "code": "ind_ID",
+    "bidirectional": false
+  },
+  "ms_my": {
+    "name": "Bahasa Melayu",
+    "region": "Malaysia",
+    "code": "zlm_MY",
+    "bidirectional": false
+  },
+  "jv_id": {
+    "name": "Basa Jawa",
+    "region": "Jawa, Indhonésiyah",
+    "code": "jav_ID",
+    "bidirectional": false
+  },
+  "tzo_mx": {
+    "name": "Bats'i k'op",
+    "region": "Jobel",
+    "code": "tzo_MX",
+    "bidirectional": false
+  },
+  "qid": {
+    "name": "Bhs. Indonesia edjaän lama",
+    "region": "Indonesia tempo doeloe",
+    "code": "qid_ID",
+    "bidirectional": false
+  },
+  "be_latn": {
+    "name": "Biełaruskaja",
+    "region": "Biełaruś",
+    "code": "bel-Latn_BY",
+    "bidirectional": false
+  },
+  "bar": {
+    "name": "Boarisch",
+    "region": "Bayern",
+    "code": "bar_DE",
+    "bidirectional": false
+  },
+  "bs_ba": {
+    "name": "Bosanski",
+    "region": "Bosna i Hercegovina",
+    "code": "bos_BA",
+    "bidirectional": false
+  },
+  "brb": {
+    "name": "Braobans",
+    "region": "Braobant",
+    "code": "qbr_NL",
+    "bidirectional": false
+  },
+  "br_fr": {
+    "name": "Brezhoneg",
+    "region": "Breizh",
+    "code": "bre_FR",
+    "bidirectional": false
+  },
+  "ca_es": {
+    "name": "Català",
+    "region": "Catalunya",
+    "code": "cat_ES",
+    "bidirectional": false
+  },
+  "val_es": {
+    "name": "Català (Valencià)",
+    "region": "País Valencià",
+    "code": "cat_ES-VC",
+    "bidirectional": false
+  },
+  "cbk_zam": {
+    "name": "Chavacano de Zamboanga",
+    "region": "Filipinas",
+    "code": "cbk_PH",
+    "bidirectional": false
+  },
+  "cy_gb": {
+    "name": "Cymraeg",
+    "region": "Cymru",
+    "code": "cym_GB",
+    "bidirectional": false
+  },
+  "qcb_es": {
+    "name": "Cántabru/Montañés",
+    "region": "Cantabria",
+    "code": "qcb_ES",
+    "bidirectional": false
+  },
+  "da_dk": {
+    "name": "Dansk",
+    "region": "Danmark",
+    "code": "dan_DK",
+    "bidirectional": false
+  },
+  "se_no": {
+    "name": "Davvisámegiella",
+    "region": "Sápmi",
+    "code": "sme_NO",
+    "bidirectional": false
+  },
+  "de_at": {
+    "name": "Deitsch",
+    "region": "Österreich",
+    "code": "bar_AT",
+    "bidirectional": false
+  },
+  "de_de": {
+    "name": "Deutsch",
+    "region": "Deutschland",
+    "code": "deu_DE",
+    "bidirectional": false
+  },
+  "et_ee": {
+    "name": "Eesti keel",
+    "region": "Eesti",
+    "code": "est_EE",
+    "bidirectional": false
+  },
+  "en_au": {
+    "name": "English",
+    "region": "Australia",
+    "code": "eng_AU",
+    "bidirectional": false
+  },
+  "en_ca": {
+    "name": "English",
+    "region": "Canada",
+    "code": "eng_CA",
+    "bidirectional": false
+  },
+  "en_nz": {
+    "name": "English",
+    "region": "New Zealand",
+    "code": "eng_NZ",
+    "bidirectional": false
+  },
+  "en_gb": {
+    "name": "English",
+    "region": "United Kingdom",
+    "code": "eng_GB",
+    "bidirectional": false
+  },
+  "es_ar": {
+    "name": "Español",
+    "region": "Argentina",
+    "code": "spa_AR",
+    "bidirectional": false
+  },
+  "es_cl": {
+    "name": "Español",
+    "region": "Chile",
+    "code": "spa_CL",
+    "bidirectional": false
+  },
+  "es_ec": {
+    "name": "Español",
+    "region": "Ecuador",
+    "code": "spa_EC",
+    "bidirectional": false
+  },
+  "es_es": {
+    "name": "Español",
+    "region": "España",
+    "code": "spa_ES",
+    "bidirectional": false
+  },
+  "es_mx": {
+    "name": "Español",
+    "region": "México",
+    "code": "spa_MX",
+    "bidirectional": false
+  },
+  "es_uy": {
+    "name": "Español",
+    "region": "Uruguay",
+    "code": "spa_UY",
+    "bidirectional": false
+  },
+  "es_ve": {
+    "name": "Español",
+    "region": "Venezuela",
+    "code": "spa_VE",
+    "bidirectional": false
+  },
+  "eo_uy": {
+    "name": "Esperanto",
+    "region": "Esperantujo",
+    "code": "epo",
+    "bidirectional": false
+  },
+  "eu_es": {
+    "name": "Euskara",
+    "region": "Euskal Herria",
+    "code": "eus_ES",
+    "bidirectional": false
+  },
+  "fil_ph": {
+    "name": "Filipino",
+    "region": "Pilipinas",
+    "code": "fil_PH",
+    "bidirectional": false
+  },
+  "fr_ca": {
+    "name": "Français",
+    "region": "Canada",
+    "code": "fra_CA",
+    "bidirectional": false
+  },
+  "fr_fr": {
+    "name": "Français",
+    "region": "France",
+    "code": "fra_FR",
+    "bidirectional": false
+  },
+  "fr_ch": {
+    "name": "Français",
+    "region": "Suisse",
+    "code": "fra_CH",
+    "bidirectional": false
+  },
+  "fy_nl": {
+    "name": "Frysk",
+    "region": "Fryslân",
+    "code": "fry_NL",
+    "bidirectional": false
+  },
+  "fra_de": {
+    "name": "Fränggisch",
+    "region": "Franggn",
+    "code": "vmf_DE",
+    "bidirectional": false
+  },
+  "fur_it": {
+    "name": "Furlan",
+    "region": "Friûl",
+    "code": "fur_IT",
+    "bidirectional": false
+  },
+  "fo_fo": {
+    "name": "Føroyskt",
+    "region": "Føroyar",
+    "code": "fao_FO",
+    "bidirectional": false
+  },
+  "ga_ie": {
+    "name": "Gaeilge",
+    "region": "Éire",
+    "code": "gle_IE",
+    "bidirectional": false
+  },
+  "gl_es": {
+    "name": "Galego",
+    "region": "Galicia / Galiza",
+    "code": "glg_ES",
+    "bidirectional": false
+  },
+  "go_fr": {
+    "name": "Galo",
+    "region": "Bertègn",
+    "code": "qga_FR",
+    "bidirectional": false
+  },
+  "gd_gb": {
+    "name": "Gàidhlig",
+    "region": "Alba",
+    "code": "gla_GB",
+    "bidirectional": false
+  },
+  "hr_hr": {
+    "name": "Hrvatski",
+    "region": "Hrvatska",
+    "code": "hrv_HR",
+    "bidirectional": false
+  },
+  "hn_no": {
+    "name": "Høgnorsk",
+    "region": "Norig",
+    "code": "qho",
+    "bidirectional": false
+  },
+  "io_en": {
+    "name": "Ido",
+    "region": "Idia",
+    "code": "ido",
+    "bidirectional": false
+  },
+  "ig_ng": {
+    "name": "Igbo",
+    "region": "Naigeria",
+    "code": "ibo_NG",
+    "bidirectional": false
+  },
+  "it_it": {
+    "name": "Italiano",
+    "region": "Italia",
+    "code": "ita_IT",
+    "bidirectional": false
+  },
+  "kw_gb": {
+    "name": "Kernewek",
+    "region": "Kernow",
+    "code": "cor_GB",
+    "bidirectional": false
+  },
+  "ksh": {
+    "name": "Kölsch/Ripoarisch",
+    "region": "Rhingland",
+    "code": "ksh_DE",
+    "bidirectional": false
+  },
+  "lol_us": {
+    "name": "LOLCAT",
+    "region": "Kingdom of Cats",
+    "code": "qll",
+    "bidirectional": false
+  },
+  "lv_lv": {
+    "name": "Latviešu",
+    "region": "Latvija",
+    "code": "lav_LV",
+    "bidirectional": false
+  },
+  "lt_lt": {
+    "name": "Lietuvių",
+    "region": "Lietuva",
+    "code": "lit_LT",
+    "bidirectional": false
+  },
+  "li_li": {
+    "name": "Limburgs",
+    "region": "Limburg",
+    "code": "lim_NL",
+    "bidirectional": false
+  },
+  "la_la": {
+    "name": "Lingua Latina",
+    "region": "Latium",
+    "code": "lat_VA",
+    "bidirectional": false
+  },
+  "lmo": {
+    "name": "Lombard",
+    "region": "Lombardia",
+    "code": "lmo_IT",
+    "bidirectional": false
+  },
+  "lb_lu": {
+    "name": "Lëtzebuergesch",
+    "region": "Lëtzebuerg",
+    "code": "ltz_LU",
+    "bidirectional": false
+  },
+  "hu_hu": {
+    "name": "Magyar",
+    "region": "Magyarország",
+    "code": "hun_HU",
+    "bidirectional": false
+  },
+  "mt_mt": {
+    "name": "Malti",
+    "region": "Malta",
+    "code": "mlt_MT",
+    "bidirectional": false
+  },
+  "isv": {
+    "name": "Medžuslovjansky",
+    "region": "Slovjanščina",
+    "code": "qis",
+    "bidirectional": false
+  },
+  "nah": {
+    "name": "Mēxikatlahtōlli",
+    "region": "Mēxiko",
+    "code": "nhe_MX",
+    "bidirectional": false
+  },
+  "nl_nl": {
+    "name": "Nederlands",
+    "region": "Nederland",
+    "code": "nld_NL",
+    "bidirectional": false
+  },
+  "pls": {
+    "name": "Ngiiwà",
+    "region": "Ndanìꞌngà",
+    "code": "pls_MX",
+    "bidirectional": false
+  },
+  "no_no": {
+    "name": "Norsk bokmål",
+    "region": "Norge",
+    "code": "nob_NO",
+    "bidirectional": false
+  },
+  "nn_no": {
+    "name": "Norsk nynorsk",
+    "region": "Noreg",
+    "code": "nno_NO",
+    "bidirectional": false
+  },
+  "oc_fr": {
+    "name": "Occitan",
+    "region": "Occitània",
+    "code": "oci_FR",
+    "bidirectional": false
+  },
+  "en_pt": {
+    "name": "Pirate Speak",
+    "region": "The Seven Seas",
+    "code": "qpe",
+    "bidirectional": false
+  },
+  "nds_de": {
+    "name": "Plattdüütsch",
+    "region": "Düütschland",
+    "code": "nds_DE",
+    "bidirectional": false
+  },
+  "pl_pl": {
+    "name": "Polski",
+    "region": "Polska",
+    "code": "pol_PL",
+    "bidirectional": false
+  },
+  "pt_br": {
+    "name": "Português",
+    "region": "Brasil",
+    "code": "por_BR",
+    "bidirectional": false
+  },
+  "pt_pt": {
+    "name": "Português",
+    "region": "Portugal",
+    "code": "por_PT",
+    "bidirectional": false
+  },
+  "qya_aa": {
+    "name": "Quenya",
+    "region": "Arda",
+    "code": "qya",
+    "bidirectional": false
+  },
+  "ro_ro": {
+    "name": "Română",
+    "region": "România",
+    "code": "ron_RO",
+    "bidirectional": false
+  },
+  "de_ch": {
+    "name": "Schwiizerdütsch",
+    "region": "Schwiiz",
+    "code": "gsw_CH",
+    "bidirectional": false
+  },
+  "enws": {
+    "name": "Shakespearean English",
+    "region": "Kingdom of England",
+    "code": "qes",
+    "bidirectional": false
+  },
+  "sq_al": {
+    "name": "Shqip",
+    "region": "Shqipëri",
+    "code": "sqi_AL",
+    "bidirectional": false
+  },
+  "sk_sk": {
+    "name": "Slovenčina",
+    "region": "Slovensko",
+    "code": "slk_SK",
+    "bidirectional": false
+  },
+  "sl_si": {
+    "name": "Slovenščina",
+    "region": "Slovenija",
+    "code": "slv_SI",
+    "bidirectional": false
+  },
+  "so_so": {
+    "name": "Soomaali",
+    "region": "Soomaaliya",
+    "code": "som_SO",
+    "bidirectional": false
+  },
+  "sr_cs": {
+    "name": "Srpski",
+    "region": "Srbija",
+    "code": "srp-Latn_RS",
+    "bidirectional": false
+  },
+  "fi_fi": {
+    "name": "Suomi",
+    "region": "Suomi",
+    "code": "fin_FI",
+    "bidirectional": false
+  },
+  "sv_se": {
+    "name": "Svenska",
+    "region": "Sverige",
+    "code": "swe_SE",
+    "bidirectional": false
+  },
+  "sxu": {
+    "name": "Säggs’sch",
+    "region": "Saggsn",
+    "code": "sxu_DE",
+    "bidirectional": false
+  },
+  "tl_ph": {
+    "name": "Tagalog",
+    "region": "Pilipinas",
+    "code": "tgl_PH",
+    "bidirectional": false
+  },
+  "vi_vn": {
+    "name": "Tiếng Việt",
+    "region": "Việt Nam",
+    "code": "vie_VN",
+    "bidirectional": false
+  },
+  "tr_tr": {
+    "name": "Türkçe",
+    "region": "Türkiye",
+    "code": "tur_TR",
+    "bidirectional": false
+  },
+  "vp_vl": {
+    "name": "Viossa",
+    "region": "Vilant",
+    "code": "qpv",
+    "bidirectional": false
+  },
+  "nl_be": {
+    "name": "Vlaams",
+    "region": "België",
+    "code": "nld_BE",
+    "bidirectional": false
+  },
+  "vec_it": {
+    "name": "Vèneto",
+    "region": "Veneto",
+    "code": "vec_IT",
+    "bidirectional": false
+  },
+  "vro": {
+    "name": "Võro",
+    "region": "Eesti",
+    "code": "vro_EE",
+    "bidirectional": false
+  },
+  "yo_ng": {
+    "name": "Yorùbá",
+    "region": "Nàìjíríà",
+    "code": "yor_NG",
+    "bidirectional": false
+  },
+  "jbo_en": {
+    "name": "la .lojban.",
+    "region": "la jbogu'e",
+    "code": "jbo",
+    "bidirectional": false
+  },
+  "tlh_aa": {
+    "name": "tlhIngan Hol",
+    "region": "tlhIngan wo'",
+    "code": "tlh",
+    "bidirectional": false
+  },
+  "tok": {
+    "name": "toki pona",
+    "region": "kulupu pona",
+    "code": "tok",
+    "bidirectional": false
+  },
+  "is_is": {
+    "name": "Íslenska",
+    "region": "Ísland",
+    "code": "isl_IS",
+    "bidirectional": false
+  },
+  "ovd": {
+    "name": "Övdalska",
+    "region": "Swerre",
+    "code": "ovd_SE",
+    "bidirectional": false
+  },
+  "uz_uz": {
+    "name": "Özbekça",
+    "region": "Özbekiston",
+    "code": "uzb_UZ",
+    "bidirectional": false
+  },
+  "cs_cz": {
+    "name": "Čeština",
+    "region": "Česko",
+    "code": "ces_CZ",
+    "bidirectional": false
+  },
+  "szl": {
+    "name": "Ślōnski",
+    "region": "Gōrny Ślōnsk",
+    "code": "szl_PL",
+    "bidirectional": false
+  },
+  "en_ud": {
+    "name": "ɥsᴉꞁᵷuƎ",
+    "region": "uʍoᗡ ǝpᴉsd∩",
+    "code": "eng-Qabs_AU",
+    "bidirectional": false
+  },
+  "haw_us": {
+    "name": "ʻŌlelo Hawaiʻi",
+    "region": "Hawaiʻi",
+    "code": "haw_US",
+    "bidirectional": false
+  },
+  "el_gr": {
+    "name": "Ελληνικά",
+    "region": "Ελλάδα",
+    "code": "ell_GR",
+    "bidirectional": false
+  },
+  "ba_ru": {
+    "name": "Башҡортса",
+    "region": "Башҡортостан, Рәсәй",
+    "code": "bak_RU-BA",
+    "bidirectional": false
+  },
+  "be_by": {
+    "name": "Беларуская",
+    "region": "Беларусь",
+    "code": "bel_BY",
+    "bidirectional": false
+  },
+  "bg_bg": {
+    "name": "Български",
+    "region": "България",
+    "code": "bul_BG",
+    "bidirectional": false
+  },
+  "hal_ua": {
+    "name": "Галицка",
+    "region": "Галичина, Вкраїна",
+    "code": "qha_UA",
+    "bidirectional": false
+  },
+  "ky_kg": {
+    "name": "Кыргызча",
+    "region": "Кыргызстан",
+    "code": "kir_KG",
+    "bidirectional": false
+  },
+  "mk_mk": {
+    "name": "Македонски",
+    "region": "Северна Македонија",
+    "code": "mkd_MK",
+    "bidirectional": false
+  },
+  "mn_mn": {
+    "name": "Монгол",
+    "region": "Монгол Улс",
+    "code": "mon_MN",
+    "bidirectional": false
+  },
+  "ry_ua": {
+    "name": "Руснацькый",
+    "region": "Пудкарпатя, Украина",
+    "code": "rue_UA",
+    "bidirectional": false
+  },
+  "ru_ru": {
+    "name": "Русский",
+    "region": "Россия",
+    "code": "rus_RU",
+    "bidirectional": false
+  },
+  "rpr": {
+    "name": "Русскій дореформенный",
+    "region": "Россійская имперія",
+    "code": "qpr",
+    "bidirectional": false
+  },
+  "sah_sah": {
+    "name": "Сахалыы",
+    "region": "Cаха Сирэ",
+    "code": "sah_RU-SA",
+    "bidirectional": false
+  },
+  "sr_sp": {
+    "name": "Српски",
+    "region": "Србија",
+    "code": "srp-Cyrl_RS",
+    "bidirectional": false
+  },
+  "tt_ru": {
+    "name": "Татарча",
+    "region": "Татарстан, Рәсәй",
+    "code": "tat_RU-TA",
+    "bidirectional": false
+  },
+  "uk_ua": {
+    "name": "Українська",
+    "region": "Україна",
+    "code": "ukr_UA",
+    "bidirectional": false
+  },
+  "cv_cu": {
+    "name": "Чӑвашла",
+    "region": "Чӑваш Ен, Раҫҫей",
+    "code": "chv_RU-CU",
+    "bidirectional": false
+  },
+  "kk_kz": {
+    "name": "Қазақша",
+    "region": "Қазақстан",
+    "code": "kaz_KZ",
+    "bidirectional": false
+  },
+  "hy_am": {
+    "name": "Հայերեն",
+    "region": "Հայաստան",
+    "code": "hye_AM",
+    "bidirectional": false
+  },
+  "yi_de": {
+    "name": "ייִדיש",
+    "region": "אשכנזיש יידן",
+    "code": "yid_IL",
+    "bidirectional": true
+  },
+  "he_il": {
+    "name": "עברית",
+    "region": "ישראל",
+    "code": "heb_IL",
+    "bidirectional": true
+  },
+  "ar_sa": {
+    "name": "العربية",
+    "region": "العالم العربي",
+    "code": "ara_SA",
+    "bidirectional": true
+  },
+  "zlm_arab": {
+    "name": "بهاس ملايو",
+    "region": "مليسيا",
+    "code": "zlm-Arab_MY",
+    "bidirectional": true
+  },
+  "fa_ir": {
+    "name": "فارسی",
+    "region": "ايران",
+    "code": "fas_IR",
+    "bidirectional": true
+  },
+  "hi_in": {
+    "name": "हिंदी",
+    "region": "भारत",
+    "code": "hin_IN",
+    "bidirectional": false
+  },
+  "ta_in": {
+    "name": "தமிழ்",
+    "region": "இந்தியா",
+    "code": "tam_IN",
+    "bidirectional": false
+  },
+  "kn_in": {
+    "name": "ಕನ್ನಡ",
+    "region": "ಭಾರತ",
+    "code": "kan_IN",
+    "bidirectional": false
+  },
+  "th_th": {
+    "name": "ไทย",
+    "region": "ประเทศไทย",
+    "code": "tha_TH",
+    "bidirectional": false
+  },
+  "lo_la": {
+    "name": "ລາວ",
+    "region": "ປະເທດລາວ",
+    "code": "lao_LA",
+    "bidirectional": false
+  },
+  "ka_ge": {
+    "name": "ქართული",
+    "region": "საქართველო",
+    "code": "kat_GE",
+    "bidirectional": false
+  },
+  "lzh": {
+    "name": "文言",
+    "region": "華夏",
+    "code": "lzh",
+    "bidirectional": false
+  },
+  "ja_jp": {
+    "name": "日本語",
+    "region": "日本",
+    "code": "jpn_JP",
+    "bidirectional": false
+  },
+  "zh_cn": {
+    "name": "简体中文",
+    "region": "中国大陆",
+    "code": "zho-Hans_CN",
+    "bidirectional": false
+  },
+  "zh_tw": {
+    "name": "繁體中文",
+    "region": "台灣",
+    "code": "zho-Hant_TW",
+    "bidirectional": false
+  },
+  "zh_hk": {
+    "name": "繁體中文",
+    "region": "香港特別行政區",
+    "code": "zho-Hant_HK",
+    "bidirectional": false
+  },
+  "ko_kr": {
+    "name": "한국어",
+    "region": "대한민국",
+    "code": "kor_KR",
+    "bidirectional": false
+  },
+  "got_de": {
+    "name": "𐌲𐌿𐍄𐍂𐌰𐌶𐌳𐌰",
+    "region": "𐌲𐌿𐍄𐌸𐌹𐌿𐌳𐌰",
+    "code": "got",
+    "bidirectional": false
+  }
+}
